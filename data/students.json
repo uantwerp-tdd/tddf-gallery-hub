@@ -39,5 +39,11 @@
   "pagesUrl": "https://tddf-ua.github.io/settings-panel/",
   "modelType": "Teachable Machine",
   "challenge": "Identifies [your classes] — adjustable text size, contrast, and speech rate"
+},
+{
+  "name": "clics-color-assistant",
+  "repoUrl": "https://github.com/ClicsCollor/Clics-Color-Assistent",
+  "pagesUrl": "https://clicscollor.github.io/Clics-Color-Assistent/",
+  "modelType": "Teachable Machine",
+  "challenge": "A machine learning model that recognises four colours of Clics building blocks to help colour-blind children identify them."
 }
-]
