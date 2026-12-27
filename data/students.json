@@ -46,5 +46,12 @@
   "pagesUrl": "https://clicscollor.github.io/Clics-Color-Assistent/",
   "modelType": "Teachable Machine",
   "challenge": "A machine learning model that recognises four colours of Clics building blocks to help colour-blind children identify them."
+},
+{
+  "name": "Spice Recognizer",
+  "repoUrl": "https://github.com/MM3489/spice-recognizer",
+  "pagesUrl": "https://mm3489.github.io/spice-recognizer/",
+  "modelType": "Teachable Machine",
+  "challenge": "Helps students who are learning to cook identify six whole spices with their phone camera."
 }
 ]
