@@ -47,4 +47,12 @@
   "modelType": "Teachable Machine",
   "challenge": "A machine learning model that recognises four colours of Clics building blocks to help colour-blind children identify them."
 }
+,
+{
+  "name": "makerline",
+  "repoUrl": "https://github.com/makerline/presser_foot_finder",
+  "pagesUrl": "https://makerline.github.io/presser_foot_finder/",
+  "modelType": "Teachable Machine",
+  "challenge": "Tells apart four sewing machine hemming feet that look almost the same, and shows how to set the machine for each one."
+}
 ]
